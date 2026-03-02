@@ -6,7 +6,6 @@ This repository contains a curated Tamil Question–Answer dataset in the agricu
 
 The dataset has been compiled from Krishi Call Center (KCC) Tamil Nadu records spanning the years 2020 to 2025. It is designed to support agricultural AI applications, Tamil language models, and domain-specific conversational systems.
 
----
 
 ## Dataset Information
 
@@ -17,7 +16,6 @@ The dataset has been compiled from Krishi Call Center (KCC) Tamil Nadu records s
 - Format: Structured Question–Answer pairs  
 - File Type: CSV  
 
----
 
 ## Data Source
 
@@ -25,7 +23,6 @@ The base data was curated from agricultural advisory interactions recorded under
 
 The original entries primarily consisted of farmer queries and advisory statements.
 
----
 
 ## Data Processing Methodology
 
@@ -56,7 +53,6 @@ The processed data was organized into structured Question–Answer pairs suitabl
 - RAG pipelines  
 - Domain-specific AI assistants  
 
----
 
 ## Use Cases
 
@@ -66,7 +62,6 @@ The processed data was organized into structured Question–Answer pairs suitabl
 - Rural advisory automation tools  
 - Agricultural knowledge retrieval systems  
 
----
 
 ## Ethical Considerations
 
@@ -74,7 +69,6 @@ This dataset is derived from agricultural advisory interactions. Users are respo
 
 Any sensitive or personal information, if present, should be handled in compliance with applicable data protection standards.
 
----
 
 ## Contributions
 
@@ -82,13 +76,9 @@ Contributions, improvements, and validation support are welcome.
 
 Please open an issue or submit a pull request for suggestions or enhancements.
 
----
-
 ## License
 
 - Research Use Only  
-
----
 
 ## Contact
 
